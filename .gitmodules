@@ -1,0 +1,3 @@
+[submodule "math-utils"]
+	path = math-utils
+	url = git@github.com:AhmadKhan010/math-utils.git
