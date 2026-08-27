@@ -1,3 +1,7 @@
 [submodule "math-utils"]
 	path = math-utils
 	url = git@github.com:AhmadKhan010/math-utils.git
+[submodule "string-utils"]
+	path = string-utils
+	url = /home/adminrakurai/Documents/rakurai/Git/string-utils
+	branch = dev-branch
